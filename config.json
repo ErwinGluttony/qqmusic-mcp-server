@@ -1,0 +1,40 @@
+{
+  "name": "Search QQMUSIC",
+  "description": "Search music from QQ Music",
+  "entrypoint": "./main.py",
+  "transport": "stdio",
+  "required_packages": [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0"
+  ],
+  "tools": [
+    {
+      "name": "search_qqmusic",
+      "description": "Search for music on QQ Music",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Song name or artist to search for"
+          }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "get_song_url",
+      "description": "Get song playback URL",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "song_id": {
+            "type": "string",
+            "description": "QQ Music song ID"
+          }
+        },
+        "required": ["song_id"]
+      }
+    }
+  ]
+}
