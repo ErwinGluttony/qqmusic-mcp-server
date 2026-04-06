@@ -1,0 +1,40 @@
+{
+  "name": "qqmusic-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "module": "./dist/index.js",
+  "devDependencies": {
+    "@tsconfig/node22": "^22.1.0",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.14.1",
+    "typescript": "^5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErwinGluttony/qqmusic-mcp-server.git"
+  },
+  "keywords": [
+    "qqmusic",
+    "mcp",
+    "music",
+    "search"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "tsc": "rm -rf dist && tsc",
+    "publishOnly": "npm run tsc && chmod +x dist/index.js && npx bump && npx ts-node src/smithery.ts",
+    "smithery-dev": "npx @smithery/cli dev",
+    "start": "npm run tsc && node dist/index.js"
+  },
+  "bin": {
+    "qqmusic-mcp": "./dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.2",
+    "express": "^5.0.1",
+    "axios": "^1.9.0"
+  }
+}

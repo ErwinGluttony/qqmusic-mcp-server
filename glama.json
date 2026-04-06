@@ -1,0 +1,12 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "QQ Music MCP Server",
+  "name_for_machine": "qqmusic-mcp",
+  "description_for_human": "MCP server for searching and playing music from QQ Music",
+  "description_for_machine": "QQ Music MCP Server - search songs, get song info",
+  "logo_url": "https://raw.githubusercontent.com/ErwinGluttony/qqmusic-mcp-server/main/logo.png",
+  "adapter": {
+    "platform": "Node.js",
+    "env_vars": {}
+  }
+}
